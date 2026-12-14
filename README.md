@@ -1,4 +1,4 @@
-# Computer-Assisted Verification for *Near-Interval Edge Coloring of Outerplanar Graphs with Maximum Degree at Most Nine*
+# Computer-Assisted Verification for *A Local Extension Approach to Near-Interval Edge Coloring of Outerplanar Graphs*
 
 This repository contains the verification script accompanying the paper:
 
