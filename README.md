@@ -3,7 +3,6 @@
 This repository contains the verification script accompanying the paper:
 
 > **Near-Interval Edge Coloring of Outerplanar Graphs with Maximum Degree at Most Nine**  
-> Arthur Alcântara and Xu Yang (Instituto de Computação, Universidade Federal de Alagoas)
 
 The script `outerplanar_computer_verifier.py` exhaustively verifies **Lemma 2.3** and **Lemma 2.4** of the manuscript and can optionally produce and independently audit a compressed certificate covering all normalized instances.
 
